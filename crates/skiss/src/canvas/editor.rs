@@ -258,8 +258,7 @@ impl Editor {
     pub fn selected_text(&self) -> String {
         let (a, b) = self.selection();
         let mut out = String::new();
-        for li in a.line..=b.line {
-            let l = &self.lines[li];
+        for (li, l) in self.lines.iter().enumerate().take(b.line + 1).skip(a.line) {
             let from = if li == a.line { a.col } else { 0 };
             let to = if li == b.line { b.col } else { l.chars.len() };
             if li > a.line {
