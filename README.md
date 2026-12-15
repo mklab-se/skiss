@@ -11,9 +11,9 @@
 <!-- "What's new" callout: keep it right after the badges and refresh it on every minor/major
      release (version and a one-line summary of the headline changes). Only link CHANGELOG.md. -->
 <p align="center">
-  <strong>skiss 0.2</strong> is here: press <code>.</code> and just write. Skiss puts the note
+  <strong>skiss 0.3</strong> is here: press <code>.</code> and just write. Skiss puts the note
   where it belongs on your board, in the format of its neighbors, and AI can write or draw it
-  for you.<br>
+  for you. Setting up that AI is now a few plain questions: <code>skiss ai config</code>.<br>
   <a href="CHANGELOG.md"><strong>What's new</strong></a>
 </p>
 
