@@ -71,4 +71,4 @@ rfd = "0.17"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
 
 # AI
-ailloy = { version = "3.0", default-features = false, features = ["config-tui"] }
+ailloy = { version = "5.0.1", default-features = false, features = ["config-tui"] }

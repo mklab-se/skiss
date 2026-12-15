@@ -96,7 +96,7 @@ shared global config (`~/.config/ailloy/config.yaml`). To call a model from a co
 
 - Edition 2024, MSRV 1.95 (`[workspace.package]`; required by egui/eframe 0.37).
 - All deps are declared in the root `[workspace.dependencies]` and inherited with `.workspace = true`.
-  Current majors: clap 4.6, tokio 1.53, colored 3, dirs 7, thiserror 2, ailloy 3.0, reqwest 0.13.
+  Current majors: clap 4.6, tokio 1.53, colored 3, dirs 7, thiserror 2, ailloy 5.0, reqwest 0.13.
   YAML is `serde_norway` 0.9, the maintained drop-in fork of the deprecated `serde_yaml`
   (chosen fleet-wide 2026-10-07).
 - Building from source on Windows needs NASM and CMake on `PATH`, because `aws-lc-rs`

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Ailloy 5.0.1. `skiss ai config` asks plain questions, one line at a time, instead of opening a
+  full-screen dashboard
+
 ## [0.2.0] - 2026-10-20
 
 ### Added
